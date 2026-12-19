@@ -91,9 +91,39 @@
   </url>
   <url>
     <loc>https://www.bluegrasscybersecurity.com/blog.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.bluegrasscybersecurity.com/blog/board-security-reporting.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bluegrasscybersecurity.com/blog/exam-evidence-checklist.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bluegrasscybersecurity.com/blog/risk-register-refresh.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bluegrasscybersecurity.com/blog/year-end-policy-review.html</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.bluegrasscybersecurity.com/blog/msp-oversight-questions.html</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.bluegrasscybersecurity.com/blog/vendor-access-review.html</loc>
