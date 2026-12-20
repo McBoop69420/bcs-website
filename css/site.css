@@ -124,7 +124,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .ring span{font-size:14.5px;color:var(--muted)}
 .plan-row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:17px;padding:12px 0;border-top:1px solid var(--line)}
 .plan .chip{font-size:13.5px;padding:3px 11px}
-.toast{position:absolute;right:-8px;bottom:12px;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.3;box-shadow:0 22px 44px -22px rgba(15,26,43,.45);z-index:2;animation:toast-in .5s cubic-bezier(.2,.8,.2,1) 1s both}
+.toast{position:absolute;right:-8px;bottom:-6px;background:var(--white);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.3;box-shadow:0 22px 44px -22px rgba(15,26,43,.45);z-index:2;animation:toast-in .5s cubic-bezier(.2,.8,.2,1) 1s both}
 .toast i{width:32px;height:32px;border-radius:50%;background:var(--green);display:grid;place-items:center;flex:none}
 .toast i::after{content:"";width:11px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
 .toast b{display:block}
