@@ -129,21 +129,35 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .toast i::after{content:"";width:11px;height:6px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
 .toast b{display:block}
 .toast span{color:var(--muted);font-size:13.5px}
+/* Inciting event: evidence arrives on the last row (file name + upload bar), then the row closes. */
+.plan-row-hit{position:relative}
+.row-main{display:grid;gap:3px}
+.row-sub{display:grid;font-size:13px;line-height:1.2}
+.row-sub>span{grid-area:1/1}
+.sub-wait{color:var(--muted);opacity:0;visibility:hidden;animation:sub-out .25s ease 1s both}
+.sub-file{color:var(--green);font-weight:600;display:flex;align-items:center;gap:6px;animation:sub-in .4s cubic-bezier(.2,.8,.2,1) 1s both}
+.sub-file::before{content:"";width:9px;height:11px;border:1.5px solid currentColor;border-radius:2px;flex:none}
+.plan-row-hit::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--green);transform-origin:left;opacity:0;animation:upload .8s ease 1s both}
+.plan-row-hit::before{content:"";position:absolute;inset:1px -10px 0;background:var(--mint);border-radius:10px;opacity:0;z-index:-1;animation:row-flash 1s ease 1.85s both}
+@keyframes sub-out{from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden}}
+@keyframes sub-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes upload{from{transform:scaleX(0);opacity:1}85%{transform:scaleX(1);opacity:1}to{transform:scaleX(1);opacity:0}}
+@keyframes row-flash{from{opacity:0}25%{opacity:1}to{opacity:0}}
 @keyframes toast-in{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
 /* Hero sequence: the last row flips to Closed, the ring fills, then the toast pops up. */
-.toast{animation-delay:1.7s}
+.toast{animation-delay:2.6s}
 .chip-swap{display:inline-grid}
 .chip-swap>.chip{grid-area:1/1;justify-self:end}
-.chip-swap>.chip-progress{opacity:0;visibility:hidden;animation:chip-out .3s ease 1.2s both}
-.chip-swap>.chip-closed{animation:chip-in .5s cubic-bezier(.2,.8,.2,1) 1.2s both}
+.chip-swap>.chip-progress{opacity:0;visibility:hidden;animation:chip-out .3s ease 1.9s both}
+.chip-swap>.chip-closed{animation:chip-in .5s cubic-bezier(.2,.8,.2,1) 1.9s both}
 @keyframes chip-out{from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden;transform:scale(.8)}}
 @keyframes chip-in{from{opacity:0;transform:scale(.7)}60%{transform:scale(1.1)}to{opacity:1;transform:none}}
-.ring-fill{animation:ring-fill .7s ease-out 1.2s both}
+.ring-fill{animation:ring-fill .7s ease-out 1.9s both}
 @keyframes ring-fill{from{stroke-dasharray:23.5 95}to{stroke-dasharray:47 95}}
 .ring .count{display:grid}
 .ring .count>span{grid-area:1/1;font:inherit;letter-spacing:inherit;color:inherit}
-.count-old{opacity:0;visibility:hidden;animation:count-out .25s ease 1.2s both}
-.count-new{animation:count-in .35s ease 1.3s both}
+.count-old{opacity:0;visibility:hidden;animation:count-out .25s ease 1.9s both}
+.count-new{animation:count-in .35s ease 2s both}
 @keyframes count-out{from{opacity:1;visibility:visible}to{opacity:0;visibility:hidden;transform:translateY(-6px)}}
 @keyframes count-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
