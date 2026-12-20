@@ -239,21 +239,6 @@
         addSummaryLine(summary, industry.blurb);
       }
 
-      if (answers.q2 === "yes") {
-        var p = document.createElement("p");
-        p.appendChild(
-          document.createTextNode(
-            "Since you rely on an MSP, it's also worth having an independent set of eyes on that relationship — see "
-          )
-        );
-        var link = document.createElement("a");
-        link.href = "msp-oversight.html";
-        link.textContent = "MSP oversight";
-        p.appendChild(link);
-        p.appendChild(document.createTextNode("."));
-        summary.appendChild(p);
-      }
-
       if (summaryField) {
         var names = recommended.map(function (key) {
           return POLICY_NAMES[key];

@@ -1,6 +1,6 @@
 # Bluegrass Cybersecurity Solutions Website
 
-Static website for Bluegrass Cybersecurity Solutions, a cybersecurity consulting practice focused on risk assessments, policy development, exam prep, vendor management, MSP oversight, incident response, and board/regulatory reporting support.
+Static website for Bluegrass Cybersecurity Solutions, a cybersecurity consulting practice focused on risk assessments, policy development, exam prep, vendor management, incident response, and board/regulatory reporting support.
 
 The site is plain HTML, CSS, and JavaScript. There is no runtime build step or package dependency.
 
@@ -101,7 +101,6 @@ live and are reachable from `resources.html` and the footer link row on every pa
 - `risk-assessments.html`
 - `exam-prep.html`
 - `vendor-management.html`
-- `msp-oversight.html`
 - `policy-development.html`
 - `incident-response.html`
 
